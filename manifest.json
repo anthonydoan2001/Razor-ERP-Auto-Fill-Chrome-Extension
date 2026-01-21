@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "Razor ERP Auto-Fill",
   "version": "1.1",
-  "description": "Auto-fill audit forms in Razor ERP with Quick Scan Mode",
+  "description": "Auto-fill audit forms in Razor ERP",
   "permissions": ["activeTab", "scripting", "storage", "notifications"],
   "action": {
     "default_popup": "popup.html"
@@ -10,13 +10,6 @@
   "background": {
     "service_worker": "background.js"
   },
-  "content_scripts": [
-    {
-      "matches": ["*://*.razorerp.com/*"],
-      "js": ["content.js"],
-      "run_at": "document_idle"
-    }
-  ],
   "commands": {
     "fill-form": {
       "suggested_key": {
